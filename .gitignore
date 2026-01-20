@@ -1,0 +1,22 @@
+# Entorno virtual
+venv/
+__pycache__/
+*.pyc
+
+# Base de datos
+datos.db
+
+# Archivos Excel
+*.xlsx
+
+# Variables de entorno
+.env
+
+# Logs
+*.log
+
+# VS Code
+.vscode/
+
+# Windows
+Thumbs.db
